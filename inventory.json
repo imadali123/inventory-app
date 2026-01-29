@@ -1,0 +1,18 @@
+{
+    "1": {
+        "name": "pen",
+        "quantity": 10,
+        "price": 20.020000000000003,
+        "category": "Other",
+        "date_added": "2026-01-29 23:20:55",
+        "last_updated": "2026-01-29 23:23:11"
+    },
+    "2": {
+        "name": "switch",
+        "quantity": 20,
+        "price": 20.0,
+        "category": "Electronics",
+        "date_added": "2026-01-29 23:23:59",
+        "last_updated": "2026-01-29 23:23:59"
+    }
+}
